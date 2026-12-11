@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Application form</title>
+  <!--link rel="stylesheet" href="Mywebsite//Alhilal.css"-->
+  <style>
+    body{
+  background:linear-gradient(to right, hwb(200 60% 22%),hwb(0 56% 44%))
+}
+
+h1{
+  text-align: center;
+}
+
+textarea{
+  width:300px;
+  height: 100px;
+  background:hwb(0 85% 15%);
+  color: lab(0% 0 0);
+}
+button {
+  background:linear-gradient(hwb(176 69% 15%),hwb(163 56% 35%))
+}
+footer {
+  text-align: center;
+}
+    input{
+      background:hwb(0 85% 15%);
+    }
+    select {
+      background:hwb(0 83% 17%);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1> AL-HILAL APPLICATION FORM </h1>
+  </header>
+  <form>
+    
+  <fieldset id="pad1">
+    <legend class="mas1">FIRST Inf</legend>
+    <label>first name</label>
+    <input type="text" placeholder="Enter your first name"><br><br>
+    <label>Midule name</label>
+    <input type="text" placeholder="Enter your Midule name"><br><br>
+    <label>Last name</label>
+    <input type="text" placeholder="Enter your Last name"><br><br>
+    <label>Full name</label>
+    <input type="text" placeholder="Full name"><br><br>
+    <label>YOUR DOB</label>
+    <input type="date">
+      <br><br>
+    <label>Gender:</label>
+    <select>
+     <option type="radio" value="male">MALE
+     <option type="radio"value="female">FEMALE
+     <option type="radio"value="custom">CUSTOM
+    </select>
+  </fieldset>
+    <br>
+  <fieldset>
+    <label>Full name</label>
+    <input type="text" placeholder="enter your full name">
+   <br><br>
+    <label>Password</label>
+    <input type="password" placeholder="enter your password">
+    <br><br>
+        <label>phone number</label>
+    <input type="number" placeholder="enter your phone number">
+    <br><br>
+    <textarea type="text" placeholder="add description......."></textarea>
+    <legend class="mas2">SECOND Inf</legend>
+    </fieldset>
+    <footer>
+    <br>
+    <button type="button" name="submite">SUBMITE</button>
+    <br><br>
+    </footer>
+  </form>
+  
+</body>
+</html>
