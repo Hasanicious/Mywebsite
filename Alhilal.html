@@ -20,9 +20,13 @@ textarea{
   background:hwb(0 85% 15%);
   color: lab(0% 0 0);
 }
+    
 button {
+  border-radius:30px solid;
+  border:15px;
   background:linear-gradient(hwb(176 69% 15%),hwb(163 56% 35%))
-}
+ }
+    
 footer {
   text-align: center;
 }
@@ -38,47 +42,165 @@ footer {
   <header>
     <h1> AL-HILAL APPLICATION FORM </h1>
   </header>
-  <form>
+  <form action="result.html" method="get" >
     
   <fieldset id="pad1">
-    <legend class="mas1">FIRST Inf</legend>
+    <legend class="mas1">Student Information</legend>
     <label>first name</label>
-    <input type="text" placeholder="Enter your first name"><br><br>
+    <input type="text" placeholder="Enter your first name" required><br><br>
     <label>Midule name</label>
-    <input type="text" placeholder="Enter your Midule name"><br><br>
+    <input type="text" placeholder="Enter your Midule name" required><br><br>
     <label>Last name</label>
-    <input type="text" placeholder="Enter your Last name"><br><br>
+    <input type="text" placeholder="Enter your Last name" required><br><br>
     <label>Full name</label>
-    <input type="text" placeholder="Full name"><br><br>
+    <input type="text" placeholder="Full name" required><br><br>
     <label>YOUR DOB</label>
-    <input type="date">
+    <input type="date" required>
+    
       <br><br>
     <label>Gender:</label>
-    <select>
-     <option type="radio" value="male">MALE
-     <option type="radio"value="female">FEMALE
-     <option type="radio"value="custom">CUSTOM
+    <select >
+     <option type="radio" value="male">MALE</option>
+     <option type="radio"value="female">FEMALE</option>
+     <option type="radio"value="custom">CUSTOM</option>
     </select>
-  </fieldset>
+    <br><br>
+    <label>Select Country:</label>
+
+<select name="country" required>
+
+<option value="">Choose your country</option>
+
+<option value="Algeria">Algeria</option>
+<option value="Angola">Angola</option>
+<option value="Benin">Benin</option>
+<option value="Botswana">Botswana</option>
+<option value="Burkina Faso">Burkina Faso</option>
+<option value="Burundi">Burundi</option>
+<option value="Cabo Verde">Cabo Verde</option>
+<option value="Cameroon">Cameroon</option>
+<option value="Central African Republic">Central African Republic</option>
+<option value="Chad">Chad</option>
+<option value="Comoros">Comoros</option>
+<option value="Republic of the Congo">Republic of the Congo</option>
+<option value="Democratic Republic of the Congo">Democratic Republic of the Congo</option>
+<option value="Cote d'Ivoire">Côte d'Ivoire</option>
+<option value="Djibouti">Djibouti</option>
+<option value="Egypt">Egypt</option>
+<option value="Equatorial Guinea">Equatorial Guinea</option>
+<option value="Eritrea">Eritrea</option>
+<option value="Eswatini">Eswatini</option>
+<option value="Ethiopia">Ethiopia</option>
+<option value="Gabon">Gabon</option>
+<option value="Gambia">Gambia</option>
+<option value="Ghana">Ghana</option>
+<option value="Guinea">Guinea</option>
+<option value="Guinea-Bissau">Guinea-Bissau</option>
+<option value="Kenya">Kenya</option>
+<option value="Lesotho">Lesotho</option>
+<option value="Liberia">Liberia</option>
+<option value="Libya">Libya</option>
+<option value="Madagascar">Madagascar</option>
+<option value="Malawi">Malawi</option>
+<option value="Mali">Mali</option>
+<option value="Mauritania">Mauritania</option>
+<option value="Mauritius">Mauritius</option>
+<option value="Morocco">Morocco</option>
+<option value="Mozambique">Mozambique</option>
+<option value="Namibia">Namibia</option>
+<option value="Niger">Niger</option>
+<option value="Nigeria" selected>Nigeria</option>
+<option value="Rwanda">Rwanda</option>
+<option value="Sao Tome and Principe">São Tomé and Príncipe</option>
+<option value="Senegal">Senegal</option>
+<option value="Seychelles">Seychelles</option>
+<option value="Sierra Leone">Sierra Leone</option>
+<option value="Somalia">Somalia</option>
+<option value="South Africa">South Africa</option>
+<option value="South Sudan">South Sudan</option>
+<option value="Sudan">Sudan</option>
+<option value="Tanzania">Tanzania</option>
+<option value="Togo">Togo</option>
+<option value="Tunisia">Tunisia</option>
+<option value="Uganda">Uganda</option>
+<option value="Zambia">Zambia</option>
+<option value="Zimbabwe">Zimbabwe</option>
+</select>
+  <br><br>
+    <label>Select State:</label>
+
+<select name="state"  required>
+
+    <option value="">Choose your State</option>
+
+    <option value="Abia">Abia</option>
+    <option value="Adamawa">Adamawa</option>
+    <option value="Akwa Ibom">Akwa Ibom</option>
+    <option value="Anambra">Anambra</option>
+    <option value="Bauchi">Bauchi</option>
+    <option value="Bayelsa">Bayelsa</option>
+    <option value="Benue">Benue</option>
+    <option value="Borno">Borno</option>
+    <option value="Cross River">Cross River</option>
+    <option value="Delta">Delta</option>
+    <option value="Ebonyi">Ebonyi</option>
+    <option value="Edo">Edo</option>
+    <option value="Ekiti">Ekiti</option>
+    <option value="Enugu">Enugu</option>
+    <option value="Gombe">Gombe</option>
+    <option value="Imo">Imo</option>
+    <option value="Jigawa">Jigawa</option>
+    <option value="Kaduna">Kaduna</option>
+    <option value="Kano">Kano</option>
+    <option value="Katsina">Katsina</option>
+    <option value="Kebbi">Kebbi</option>
+    <option value="Kogi">Kogi</option>
+    <option value="Kwara">Kwara</option>
+    <option value="Lagos">Lagos</option>
+    <option value="Nasarawa">Nasarawa</option>
+    <option value="Niger">Niger</option>
+    <option value="Ogun">Ogun</option>
+    <option value="Ondo">Ondo</option>
+    <option value="Osun">Osun</option>
+    <option value="Oyo">Oyo</option>
+    <option value="Plateau">Plateau</option>
+    <option value="Rivers" selected>Rivers</option>
+    <option value="Sokoto">Sokoto</option>
+    <option value="Taraba">Taraba</option>
+    <option value="Yobe">Yobe</option>
+    <option value="Zamfara">Zamfara</option>
+    <option value="FCT Abuja">FCT Abuja</option>
+
+</select>
+  <br><br>
+    <label>Your local goverment:</label>
+    <input type="text" placeholder="Enter your L.G.A"required>
     <br>
+    <label>Address:</label>
+    <textarea type="text" placeholder=" your address.." required></textarea>
+ <br>
+  </fieldset>
+    <br><br>
   <fieldset>
     <label>Full name</label>
-    <input type="text" placeholder="enter your full name">
+    <input type="text" placeholder="enter your full name"required>
    <br><br>
-    <label>Password</label>
-    <input type="password" placeholder="enter your password">
+    <label>Email address</label>
+    <input type="email" placeholder="enter your Email" required>
     <br><br>
         <label>phone number</label>
-    <input type="number" placeholder="enter your phone number">
+    <input type="tel" placeholder="enter your phone number" required>
     <br><br>
-    <textarea type="text" placeholder="add description......."></textarea>
-    <legend class="mas2">SECOND Inf</legend>
+    <textarea type="text" placeholder="add description......." required></textarea>
+    <legend class="mas2">parent Information</legend>
     </fieldset>
     <footer>
     <br>
-    <button type="button" name="submite">SUBMITE</button>
+     <button type="submit" name="submit">SUBMIT</button>
+   
     <br><br>
     </footer>
+
   </form>
   
 </body>
